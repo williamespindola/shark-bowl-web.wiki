@@ -8,19 +8,19 @@ Welcome to the shark-bowl wiki!
 - Event creator invite users;
 - User request to join on event;
 - User creates subjects related to an event;
-- Randomize subjecs of event;
-- Randomize user names of event;
+- Randomise subjects of event;
+- Randomise user names of event;
 - Mark some subject of event as used;
-- Randomize subjects not used when some new is added;
+- Randomise subjects not used when some new is added;
 - Count down for discussion of subject;
 - Close used subject;
-- Event creator manange permission to user update subject added;
-- Event creator manange permission to user add more of one subject;
-- Event creator manange event status and close registration subjects;
+- Event creator manage permission to user update subject added;
+- Event creator manage permission to user add more of one subject;
+- Event creator manage event status and close registration subjects;
 
-## Plus gamification
+## Plus gamefication
 - Subjects rating;
 - Subjects more used;
-- Subjects les used;
-- User more active accros the events;
+- Subjects less used;
+- User more active across the events;
 - User with subjects more rating and used;
