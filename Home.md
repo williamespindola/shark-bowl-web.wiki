@@ -16,7 +16,6 @@ Welcome to the shark-bowl wiki!
 - Close used subject;
 - Event creator manage permission to user update subject added;
 - Event creator manage permission to user add more of one subject;
-- Event creator manage event status and close registration subjects;
 
 ## Plus gamefication
 - Subjects rating;
