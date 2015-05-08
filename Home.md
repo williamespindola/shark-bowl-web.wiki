@@ -18,9 +18,6 @@ Welcome to the shark-bowl wiki!
 - Event creator manange permission to user add more of one subject;
 - Event creator manange event status and close registration subjects;
 
-## API
-- User CRUD, login and sign up
-
 ## Plus gamification
 - Subjects rating;
 - Subjects more used;
